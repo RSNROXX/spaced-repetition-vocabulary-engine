@@ -10,7 +10,7 @@ A full-stack web application designed for language learning, utilizing a mathema
 
 This application strictly separates the mathematical engine from the web routing and database layers.
 
-* **Backend:** Python 3.10 / Flask
+* **Backend:** Python 3.10+ / Flask (CI tests on Python 3.13)
 * **Database:** SQLite3 (Persistent local storage)
 * **Algorithm:** Pure Python implementation of the SuperMemo-2 (SM-2) engine (`sm2.py`)
 * **Frontend:** Vanilla HTML, CSS, and asynchronous JavaScript (`fetch` API)
@@ -22,7 +22,7 @@ This application strictly separates the mathematical engine from the web routing
 * `sm2.py`: The isolated spaced-repetition mathematical engine.
 * `init_db.py`: The schema generation and initial data seeding script.
 * `test_sm2.py`: The Pytest suite verifying standard and edge-case interval calculations.
-* `requirements.txt`: Strict dependency locking for production deployment.
+* `requirements.txt`: Project dependencies.
 
 ## 🚀 Local Development Setup
 
