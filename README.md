@@ -81,6 +81,6 @@ Critical Production Notes:
 3. **Ephemeral Storage Avoidance**: Standard Docker/Render containers wipe SQLite databases on restart. PythonAnywhere provides the required persistent file system for `vocab.db`.
 
 ## 👥 Authors
-[Rishikesh Naware](https://github.com/your-github-username)
+[Rishikesh Naware](https://github.com/rsnroxx)
 
 [Chandu Maduka](https://github.com/madukachandu26-a11y) 
